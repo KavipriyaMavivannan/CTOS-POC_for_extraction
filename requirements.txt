@@ -1,0 +1,6 @@
+Flask
+python-dotenv
+pandas
+PyMuPDF
+openpyxl
+requests

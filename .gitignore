@@ -1,0 +1,8 @@
+__pycache__/
+builderrors.txt
+*.xlsx
+config.ini
+env/
+.vscode/
+*.log
+.env
